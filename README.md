@@ -1,5 +1,7 @@
 # Finding a pickup in Ableton Live
 
+[TextTracker in Ableton Live — session screenshot and technical overview (PDF)](./TextTracker-Portfolio.pdf)
+
 I built a working transcript navigation tool for audiobook and voiceover sessions. It connects recorded words to timecode so I can find a line in Ableton Live while following the script.
 
 ## Editing example
